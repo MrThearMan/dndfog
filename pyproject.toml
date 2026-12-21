@@ -60,7 +60,7 @@ pymdown-extensions = "12.3"
 mkdocs-mermaid2-plugin = "1.2.3"
 
 [tool.poetry.group.lint.dependencies]
-mypy = "2.4.1"
+mypy = "2.5.0"
 
 [tool.poetry.scripts]
 dndfog = "dndfog.main:start"
